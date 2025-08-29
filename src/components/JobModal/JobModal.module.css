@@ -219,9 +219,8 @@
 /* Responsive Design */
 @media (max-width: 768px) {
   .jobOverlay {
-    padding: 10px;
+    padding: 30px;
   }
-  
   .jobContainer {
     max-height: 95vh;
   }

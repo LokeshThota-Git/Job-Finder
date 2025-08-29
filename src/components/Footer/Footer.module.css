@@ -1,0 +1,77 @@
+.footerContainer {
+  padding: 10px;
+  text-align: center;
+  color: #f7fafc;
+  margin-top: auto;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+.footerContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.developer {
+  margin-top: 4px;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.devLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.devLink a{
+    transition: transform 0.3s ease;
+}
+.devLink:hover {
+  color: #333;
+  text-shadow: 0 0 8px rgba(99, 179, 237, 0.7);
+}
+.devLink:hover a{
+    color: #333;
+    text-shadow: 0 0 8px rgba(99, 179, 237, 0.7);
+    
+}
+.icon {
+  font-size: 1.2rem;
+  vertical-align: middle;
+  transition: transform 0.3s ease;
+}
+.devLink:hover .icon{
+  transform: rotate(20deg) scale(1.2);
+}
+a {
+  color: #f7fafc;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+  font-size: 1rem;
+}
+
+@media (max-width: 480px) {
+  .footerContainer {
+    padding: 8px; /* Further reduce padding for mobile */
+  }
+
+  .footerContent {
+    line-height: 0.6rem; /* Smaller gap for mobile */
+  }
+
+  .devLink {
+    gap: 4px; /* Smaller space between text and icon */
+  }
+
+  .devLink .icon {
+    font-size: 1em; /* Match icon size to text on mobile */
+  }
+
+  a {
+    font-size: 0.9em; /* Reduce font size for better fit on mobile */
+  }
+}

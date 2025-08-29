@@ -156,21 +156,35 @@
 /* Responsive Design */
 @media (max-width: 768px) {
   .advancedContainer {
-    padding: 20px 15px;
-    margin: 10px;
+    padding: 30px 25px;
+    margin: 20px;
+    border-radius: 10px;
   }
-  
+  .toggleButton {
+    background: linear-gradient(270deg, #4289e1 0%, #3931ce 100%);
+    box-shadow: 0 4px 12px rgba(72, 83, 91, 0.5);
+    font-weight: 500;
+    font-size: 1rem;
+    padding: 12px 25px;
+  }
+  .toggleButton:hover {
+    background: linear-gradient(270deg, #3931ce 0%, #4289e1 100%);
+  }
   .filtersGrid {
     grid-template-columns: 1fr;
     gap: 15px;
   }
-  
+
   .filtersHeader {
     flex-direction: column;
     gap: 15px;
     text-align: center;
   }
-  
+  .filtersActions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
   .closeButton {
     align-self: flex-end;
   }

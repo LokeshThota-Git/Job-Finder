@@ -5,6 +5,15 @@
   box-sizing: border-box;
 }
 
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full viewport height */
+}
+
+main {
+  flex: 1; /* content expand ayye area */
+}
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
@@ -31,7 +40,7 @@ code {
 /* Main App Styles */
 .App {
   min-height: 100vh;
-  padding: 20px 0;
+  padding-top: 20px;
 }
 
 /* Container for consistent spacing */
@@ -44,7 +53,7 @@ code {
 /* Responsive adjustments */
 @media (max-width: 768px) {
   .App {
-    padding: 10px 0;
+    padding-top: 10px;
   }
   
   .app-container {
@@ -56,6 +65,10 @@ code {
 @media (max-width: 768px) {
   body {
     font-size: 14px;
+    -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(140deg,#7a1bda  0%, #0cc3b7 80%);
+  min-height: 100vh;
   }
   
   .container {

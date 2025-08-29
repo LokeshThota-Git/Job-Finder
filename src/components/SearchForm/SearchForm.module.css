@@ -153,14 +153,17 @@
 /* Responsive Design */
 @media (max-width: 768px) {
   .container {
-    padding: 30px 20px;
-    margin: 10px;
+    padding: 30px 25px;
+    margin: 20px 20px;
+    border-radius: 10px;
   }
   
   .container h1 {
     font-size: 2rem;
   }
-  
+  .searchButton:hover{
+    background: linear-gradient(270deg,#0cc0c3  0%, #7a1bda 100%);
+  }
   .formRow {
     grid-template-columns: 1fr;
     gap: 15px;

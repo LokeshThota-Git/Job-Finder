@@ -5,7 +5,7 @@ import AdvancedFilters from "./components/AdvancedFilter/AdvancedFilter";
 import JobModal from "./components/JobModal/JobModal";
 import { searchJobs } from "./utils/adzunaApi";
 import "./styles/global.css";
-
+import Footer from "./components/Footer/Footer";
 
 /**
  * Main App Component
@@ -128,36 +128,39 @@ function App() {
 
   return (
     <div className="App">
-      <SearchForm
-        onSearch={handleSearch}
-        onReset={handleSearchReset}
-        isLoading={isLoading}
-      />
-
-      <AdvancedFilters
-        filters={advancedFilters}
-        onFiltersChange={handleFiltersChange}
-        isVisible={showAdvancedFilters}
-        onToggle={() => setShowAdvancedFilters(!showAdvancedFilters)}
-      />
-
-      {(jobs.length > 0 || error || isLoading) && (
-        <JobResults
-          jobs={jobs}
-          totalJobs={totalJobs}
-          currentPage={currentPage}
-          onPageChange={handlePageChange}
-          onJobClick={handleJobClick}
+      <main>
+        <SearchForm
+          onSearch={handleSearch}
+          onReset={handleSearchReset}
           isLoading={isLoading}
-          error={error}
         />
-      )}
 
-      <JobModal
-        job={selectedJob}
-        isOpen={showJobModal}
-        onClose={closeJobModal}
-      />
+        <AdvancedFilters
+          filters={advancedFilters}
+          onFiltersChange={handleFiltersChange}
+          isVisible={showAdvancedFilters}
+          onToggle={() => setShowAdvancedFilters(!showAdvancedFilters)}
+        />
+
+        {(jobs.length > 0 || error || isLoading) && (
+          <JobResults
+            jobs={jobs}
+            totalJobs={totalJobs}
+            currentPage={currentPage}
+            onPageChange={handlePageChange}
+            onJobClick={handleJobClick}
+            isLoading={isLoading}
+            error={error}
+          />
+        )}
+
+        <JobModal
+          job={selectedJob}
+          isOpen={showJobModal}
+          onClose={closeJobModal}
+        />
+      </main>
+      <Footer className="footer" />
     </div>
   );
 }
